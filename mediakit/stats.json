@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "period": {
-  "from": "2026-11-03",
-  "to": "2026-11-30"
+  "from": "2026-11-04",
+  "to": "2026-12-01"
  },
  "twitch": {
-  "followers": 964,
+  "followers": 965,
   "type": "affiliate",
   "streams_28d": 10,
   "streams_per_week": 5.8,
-  "avg_stream_hours": 2.9,
+  "avg_stream_hours": 3.1,
   "window_days": 12
  },
  "youtube": {
   "subscribers": 63,
-  "views_28d": 43164,
-  "watch_hours_28d": 174,
+  "views_28d": 44422,
+  "watch_hours_28d": 179,
   "shorts_view_pct": 60,
   "shorts_view_s": 16,
   "weekly": [
-   7829,
-   3483,
-   8865,
+   7830,
+   3484,
+   7716,
    4300,
-   13286,
-   16314,
-   9638,
-   2751
+   11642,
+   19190,
+   9649,
+   3355
   ],
-  "likes_28d": 218,
+  "likes_28d": 217,
   "age": {
    "13-17": 0.7,
    "18-24": 8.2,
-   "25-34": 40.6,
-   "35-44": 31.8,
-   "45-54": 11.7,
-   "55-64": 3.1,
-   "65+": 4.0
+   "25-34": 40.0,
+   "35-44": 31.7,
+   "45-54": 11.9,
+   "55-64": 3.2,
+   "65+": 4.2
   },
   "gender": {
-   "male": 97.8,
+   "male": 97.6,
    "female": 2.3
   },
   "countries": [
@@ -49,7 +49,7 @@
    },
    {
     "code": "UA",
-    "share": 14
+    "share": 15
    },
    {
     "code": "KZ",
@@ -81,31 +81,31 @@
     "url": "https://youtube.com/shorts/LL91P0yu2f0"
    },
    {
-    "title": "Моё мясооо! Jezevec забирает T110E5 барабаном",
-    "views": 2261,
-    "url": "https://youtube.com/shorts/xR2YS6_1sC8"
+    "title": "Смотри, чё делаю 😎 Фарм серы, серия 4: 16,2 из 100 млн",
+    "views": 2411,
+    "url": "https://youtube.com/shorts/N3mabZrUVH8"
    }
   ]
  },
  "instagram": {
   "followers": 23,
-  "views_28d": 56083,
-  "reels_28d": 29,
+  "views_28d": 57217,
+  "reels_28d": 28,
   "weekly": [
    7324,
    2138,
    8644,
    5035,
    7756,
-   20852,
-   17747,
-   4957
+   20884,
+   17842,
+   6204
   ],
-  "avg_watch_s": 13.7
+  "avg_watch_s": 13.8
  },
  "tiktok": {
-  "views_28d": 11550,
-  "videos_28d": 31,
+  "views_28d": 11556,
+  "videos_28d": 30,
   "weekly": [
    1029,
    1019,
@@ -113,15 +113,15 @@
    1783,
    2623,
    4547,
-   2364,
-   447
+   2365,
+   452
   ]
  },
  "community": {
   "telegram": 45,
   "discord": 66
  },
- "shorts_views_28d": 110797,
+ "shorts_views_28d": 113195,
  "weeks": [
   "2026-10-12",
   "2026-10-19",
