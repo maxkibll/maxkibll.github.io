@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "period": {
-  "from": "2026-11-06",
-  "to": "2026-12-03"
+  "from": "2026-11-07",
+  "to": "2026-12-04"
  },
  "twitch": {
   "followers": 966,
@@ -14,10 +14,10 @@
  },
  "youtube": {
   "subscribers": 67,
-  "views_28d": 49040,
-  "watch_hours_28d": 198,
-  "shorts_view_pct": 60,
-  "shorts_view_s": 16,
+  "views_28d": 54401,
+  "watch_hours_28d": 220,
+  "shorts_view_pct": 62,
+  "shorts_view_s": 18,
   "weekly": [
    7832,
    3494,
@@ -26,16 +26,16 @@
    11642,
    11188,
    9750,
-   13312
+   13971
   ],
-  "likes_28d": 228,
+  "likes_28d": 247,
   "age": {
-   "13-17": 0.6,
-   "18-24": 8.3,
-   "25-34": 40.1,
-   "35-44": 31.5,
-   "45-54": 12.1,
-   "55-64": 3.1,
+   "13-17": 0.7,
+   "18-24": 8,
+   "25-34": 39.6,
+   "35-44": 31.7,
+   "45-54": 12.5,
+   "55-64": 3.2,
    "65+": 4.3
   },
   "gender": {
@@ -45,11 +45,11 @@
   "countries": [
    {
     "code": "RU",
-    "share": 64
+    "share": 62
    },
    {
     "code": "UA",
-    "share": 14
+    "share": 15
    },
    {
     "code": "KZ",
@@ -76,36 +76,36 @@
     "url": "https://youtube.com/shorts/vc8bhAE7FrM"
    },
    {
+    "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
+    "views": 2951,
+    "url": "https://youtube.com/shorts/yJOu_JXQvfI"
+   },
+   {
     "title": "Фугасом же, браза! Он должен был в ангаре быть уже",
     "views": 2697,
     "url": "https://youtube.com/shorts/LL91P0yu2f0"
-   },
-   {
-    "title": "Смотри, чё делаю 😎 Фарм серы, серия 4: 16,2 из 100 млн",
-    "views": 2476,
-    "url": "https://youtube.com/shorts/N3mabZrUVH8"
    }
   ]
  },
  "instagram": {
   "followers": 23,
-  "views_28d": 61201,
-  "reels_28d": 30,
+  "views_28d": 59070,
+  "reels_28d": 29,
   "weekly": [
    7324,
    2138,
    8644,
    5037,
    7775,
-   21586,
-   18550,
-   9251
+   21608,
+   18569,
+   9271
   ],
-  "avg_watch_s": 14.1
+  "avg_watch_s": 14.3
  },
  "tiktok": {
-  "views_28d": 39822,
-  "videos_28d": 33,
+  "views_28d": 39953,
+  "videos_28d": 32,
   "weekly": [
    1029,
    1019,
@@ -113,15 +113,15 @@
    1783,
    2624,
    4561,
-   2620,
-   28737
+   2622,
+   29073
   ]
  },
  "community": {
   "telegram": 44,
   "discord": 66
  },
- "shorts_views_28d": 150063,
+ "shorts_views_28d": 153424,
  "weeks": [
   "2026-10-12",
   "2026-10-19",
