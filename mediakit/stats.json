@@ -13,20 +13,20 @@
   "window_days": 15
  },
  "youtube": {
-  "subscribers": 67,
+  "subscribers": 68,
   "views_28d": 54401,
   "watch_hours_28d": 220,
   "shorts_view_pct": 62,
   "shorts_view_s": 18,
   "weekly": [
    7832,
-   3499,
+   3500,
    7722,
    4949,
    11642,
    11104,
    11016,
-   14916
+   16026
   ],
   "likes_28d": 247,
   "age": {
@@ -89,39 +89,39 @@
  },
  "instagram": {
   "followers": 23,
-  "views_28d": 59278,
-  "reels_28d": 30,
+  "views_28d": 59840,
+  "reels_28d": 31,
   "weekly": [
    7324,
    2138,
    8644,
    5037,
    7778,
-   21652,
-   18598,
-   9403
+   21670,
+   18612,
+   9933
   ],
   "avg_watch_s": 14.3
  },
  "tiktok": {
-  "views_28d": 40839,
-  "videos_28d": 33,
+  "views_28d": 41259,
+  "videos_28d": 34,
   "weekly": [
    1035,
    1023,
    2457,
    1784,
-   2630,
+   2631,
    4571,
    2632,
-   29933
+   30352
   ]
  },
  "community": {
   "telegram": 44,
   "discord": 66
  },
- "shorts_views_28d": 154518,
+ "shorts_views_28d": 155500,
  "weeks": [
   "2026-10-12",
   "2026-10-19",
