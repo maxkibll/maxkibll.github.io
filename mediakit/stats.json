@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "period": {
-  "from": "2026-11-07",
-  "to": "2026-12-04"
+  "from": "2026-11-08",
+  "to": "2026-12-05"
  },
  "twitch": {
   "followers": 966,
@@ -14,10 +14,10 @@
  },
  "youtube": {
   "subscribers": 68,
-  "views_28d": 54401,
-  "watch_hours_28d": 220,
-  "shorts_view_pct": 62,
-  "shorts_view_s": 18,
+  "views_28d": 58586,
+  "watch_hours_28d": 242,
+  "shorts_view_pct": 65,
+  "shorts_view_s": 19,
   "weekly": [
    7832,
    3501,
@@ -26,17 +26,17 @@
    11642,
    11104,
    11016,
-   17205
+   17904
   ],
-  "likes_28d": 247,
+  "likes_28d": 261,
   "age": {
-   "13-17": 0.7,
-   "18-24": 8,
-   "25-34": 39.6,
-   "35-44": 31.7,
-   "45-54": 12.5,
-   "55-64": 3.2,
-   "65+": 4.3
+   "13-17": 0.6,
+   "18-24": 7.9,
+   "25-34": 39.1,
+   "35-44": 32.2,
+   "45-54": 12.9,
+   "55-64": 3.3,
+   "65+": 4.0
   },
   "gender": {
    "male": 97.6,
@@ -49,7 +49,7 @@
    },
    {
     "code": "UA",
-    "share": 15
+    "share": 16
    },
    {
     "code": "KZ",
@@ -60,7 +60,7 @@
     "share": 7
    },
    {
-    "code": "KG",
+    "code": "DE",
     "share": 4
    }
   ],
@@ -71,41 +71,41 @@
     "url": "https://youtube.com/shorts/XW9YERLBxLE"
    },
    {
-    "title": "Видишь, как может? 😏 Jezevec под бит: 25 попаданий и 5 фрагов",
-    "views": 3092,
-    "url": "https://youtube.com/shorts/vc8bhAE7FrM"
-   },
-   {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 2951,
+    "views": 4036,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
-    "title": "Фугасом же, браза! Он должен был в ангаре быть уже",
-    "views": 2697,
-    "url": "https://youtube.com/shorts/LL91P0yu2f0"
+    "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
+    "views": 3248,
+    "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
+   },
+   {
+    "title": "Видишь, как может? 😏 Jezevec под бит: 25 попаданий и 5 фрагов",
+    "views": 3093,
+    "url": "https://youtube.com/shorts/vc8bhAE7FrM"
    }
   ]
  },
  "instagram": {
   "followers": 23,
-  "views_28d": 60615,
-  "reels_28d": 31,
+  "views_28d": 59190,
+  "reels_28d": 30,
   "weekly": [
    7324,
    2138,
    8644,
    5037,
    7778,
-   21685,
-   18632,
-   10673
+   21696,
+   18666,
+   10755
   ],
-  "avg_watch_s": 14.3
+  "avg_watch_s": 14.5
  },
  "tiktok": {
-  "views_28d": 41646,
-  "videos_28d": 34,
+  "views_28d": 41362,
+  "videos_28d": 33,
   "weekly": [
    1035,
    1023,
@@ -114,14 +114,14 @@
    2631,
    4571,
    2632,
-   30739
+   30985
   ]
  },
  "community": {
   "telegram": 44,
   "discord": 66
  },
- "shorts_views_28d": 156662,
+ "shorts_views_28d": 159138,
  "weeks": [
   "2026-10-12",
   "2026-10-19",
