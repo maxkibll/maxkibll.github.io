@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "period": {
-  "from": "2026-11-10",
-  "to": "2026-12-07"
+  "from": "2026-11-11",
+  "to": "2026-12-08"
  },
  "twitch": {
-  "followers": 968,
+  "followers": 969,
   "type": "affiliate",
   "streams_28d": 11,
   "streams_per_week": 5.5,
-  "avg_stream_hours": 3.1,
+  "avg_stream_hours": 3.3,
   "window_days": 14
  },
  "youtube": {
   "subscribers": 70,
-  "views_28d": 64978,
-  "watch_hours_28d": 284,
-  "shorts_view_pct": 65,
-  "shorts_view_s": 20,
+  "views_28d": 72724,
+  "watch_hours_28d": 327,
+  "shorts_view_pct": 66,
+  "shorts_view_s": 21,
   "weekly": [
    3505,
    7727,
-   5666,
+   4302,
    11644,
    13371,
-   11025,
-   34038,
-   3708
+   12219,
+   34278,
+   4263
   ],
-  "likes_28d": 299,
+  "likes_28d": 324,
   "age": {
    "13-17": 0.7,
-   "18-24": 7.8,
-   "25-34": 38.6,
-   "35-44": 32.3,
-   "45-54": 13.4,
+   "18-24": 7.5,
+   "25-34": 37.6,
+   "35-44": 33.3,
+   "45-54": 14.1,
    "55-64": 3.4,
-   "65+": 3.7
+   "65+": 3.4
   },
   "gender": {
    "male": 97.6,
-   "female": 2.3
+   "female": 2.4
   },
   "countries": [
    {
     "code": "RU",
-    "share": 62
+    "share": 63
    },
    {
     "code": "UA",
     "share": 16
    },
    {
-    "code": "KZ",
+    "code": "BY",
     "share": 7
    },
    {
-    "code": "BY",
+    "code": "KZ",
     "share": 7
    },
    {
@@ -66,46 +66,46 @@
   ],
   "top": [
    {
+    "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
+    "views": 6677,
+    "url": "https://youtube.com/shorts/YVecd-MpEQo"
+   },
+   {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 5036,
+    "views": 5548,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
-    "title": "О, пробил! 1093 одним выстрелом",
-    "views": 3567,
-    "url": "https://youtube.com/shorts/XW9YERLBxLE"
+    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
+    "views": 3464,
+    "url": "https://youtube.com/shorts/JrpsPhNs0to"
    },
    {
     "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
-    "views": 3424,
+    "views": 3443,
     "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
-   },
-   {
-    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3267,
-    "url": "https://youtube.com/shorts/JrpsPhNs0to"
    }
   ]
  },
  "instagram": {
   "followers": 25,
-  "views_28d": 74362,
+  "views_28d": 76446,
   "reels_28d": 33,
   "weekly": [
    2138,
    8644,
    5038,
-   7799,
-   21920,
-   19073,
-   13215,
-   14432
+   7801,
+   21936,
+   19094,
+   13277,
+   16417
   ],
-  "avg_watch_s": 15.5
+  "avg_watch_s": 15.7
  },
  "tiktok": {
-  "views_28d": 42473,
-  "videos_28d": 35,
+  "views_28d": 41615,
+  "videos_28d": 34,
   "weekly": [
    1023,
    2458,
@@ -113,15 +113,15 @@
    2633,
    4574,
    2650,
-   32884,
-   321
+   32939,
+   336
   ]
  },
  "community": {
   "telegram": 45,
   "discord": 66
  },
- "shorts_views_28d": 181813,
+ "shorts_views_28d": 190785,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
