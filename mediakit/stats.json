@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "period": {
-  "from": "2026-11-09",
-  "to": "2026-12-06"
+  "from": "2026-11-10",
+  "to": "2026-12-07"
  },
  "twitch": {
   "followers": 968,
   "type": "affiliate",
-  "streams_28d": 11,
-  "streams_per_week": 5.1,
+  "streams_28d": 10,
+  "streams_per_week": 5.4,
   "avg_stream_hours": 3.2,
-  "window_days": 15
+  "window_days": 13
  },
  "youtube": {
   "subscribers": 69,
-  "views_28d": 61272,
-  "watch_hours_28d": 264,
+  "views_28d": 64978,
+  "watch_hours_28d": 284,
   "shorts_view_pct": 65,
-  "shorts_view_s": 19,
+  "shorts_view_s": 20,
   "weekly": [
-   3503,
-   7723,
+   3504,
+   7727,
    5666,
    11644,
-   13368,
-   11024,
-   30907,
-   2589
+   13371,
+   11025,
+   33230,
+   3131
   ],
-  "likes_28d": 267,
+  "likes_28d": 299,
   "age": {
-   "13-17": 0.6,
-   "18-24": 7.7,
+   "13-17": 0.7,
+   "18-24": 7.8,
    "25-34": 38.6,
-   "35-44": 32.5,
+   "35-44": 32.3,
    "45-54": 13.4,
    "55-64": 3.4,
-   "65+": 3.9
+   "65+": 3.7
   },
   "gender": {
-   "male": 97.7,
-   "female": 2.4
+   "male": 97.6,
+   "female": 2.3
   },
   "countries": [
    {
     "code": "RU",
-    "share": 61
+    "share": 62
    },
    {
     "code": "UA",
@@ -66,62 +66,62 @@
   ],
   "top": [
    {
-    "title": "О, пробил! 1093 одним выстрелом",
-    "views": 5177,
-    "url": "https://youtube.com/shorts/XW9YERLBxLE"
-   },
-   {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 4599,
+    "views": 5036,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
+    "title": "О, пробил! 1093 одним выстрелом",
+    "views": 3567,
+    "url": "https://youtube.com/shorts/XW9YERLBxLE"
+   },
+   {
     "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
-    "views": 3395,
+    "views": 3426,
     "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
    },
    {
-    "title": "Видишь, как может? 😏 Jezevec под бит: 25 попаданий и 5 фрагов",
-    "views": 3093,
-    "url": "https://youtube.com/shorts/vc8bhAE7FrM"
+    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
+    "views": 3268,
+    "url": "https://youtube.com/shorts/JrpsPhNs0to"
    }
   ]
  },
  "instagram": {
   "followers": 24,
-  "views_28d": 64781,
+  "views_28d": 65275,
   "reels_28d": 32,
   "weekly": [
    2138,
    8644,
    5038,
-   7783,
-   21873,
-   18978,
-   12962,
-   3185
+   7788,
+   21890,
+   19006,
+   13077,
+   5583
   ],
-  "avg_watch_s": 14.5
+  "avg_watch_s": 14.7
  },
  "tiktok": {
-  "views_28d": 42539,
-  "videos_28d": 35,
+  "views_28d": 42180,
+  "videos_28d": 34,
   "weekly": [
    1023,
    2458,
    1784,
-   2632,
+   2633,
    4574,
-   2641,
-   32597,
-   95
+   2650,
+   32756,
+   156
   ]
  },
  "community": {
-  "telegram": 44,
+  "telegram": 45,
   "discord": 66
  },
- "shorts_views_28d": 168592,
+ "shorts_views_28d": 172433,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
