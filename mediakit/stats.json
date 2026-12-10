@@ -5,7 +5,7 @@
   "to": "2026-12-09"
  },
  "twitch": {
-  "followers": 972,
+  "followers": 973,
   "type": "affiliate",
   "streams_28d": 11,
   "streams_per_week": 5.5,
@@ -13,20 +13,20 @@
   "window_days": 14
  },
  "youtube": {
-  "subscribers": 71,
+  "subscribers": 72,
   "views_28d": 79768,
   "watch_hours_28d": 361,
   "shorts_view_pct": 66,
   "shorts_view_s": 21,
   "weekly": [
-   3508,
+   3509,
    7728,
    4302,
    11644,
    13375,
-   9760,
-   35246,
-   4781
+   9761,
+   35307,
+   4822
   ],
   "likes_28d": 360,
   "age": {
@@ -88,23 +88,23 @@
   ]
  },
  "instagram": {
-  "followers": 26,
-  "views_28d": 81867,
+  "followers": 27,
+  "views_28d": 81973,
   "reels_28d": 33,
   "weekly": [
    2138,
    8645,
    5052,
    7826,
-   22021,
-   19387,
-   13692,
-   22305
+   22025,
+   19434,
+   13705,
+   22347
   ],
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 41883,
+  "views_28d": 41913,
   "videos_28d": 34,
   "weekly": [
    1023,
@@ -113,15 +113,15 @@
    2634,
    4574,
    2653,
-   33220,
-   458
+   33249,
+   459
   ]
  },
  "community": {
   "telegram": 45,
   "discord": 68
  },
- "shorts_views_28d": 203518,
+ "shorts_views_28d": 203654,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
