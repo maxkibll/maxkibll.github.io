@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "period": {
-  "from": "2026-11-12",
-  "to": "2026-12-09"
+  "from": "2026-11-13",
+  "to": "2026-12-10"
  },
  "twitch": {
-  "followers": 973,
+  "followers": 975,
   "type": "affiliate",
-  "streams_28d": 11,
-  "streams_per_week": 5.5,
-  "avg_stream_hours": 3.3,
-  "window_days": 14
+  "streams_28d": 12,
+  "streams_per_week": 5.6,
+  "avg_stream_hours": 3.2,
+  "window_days": 15
  },
  "youtube": {
-  "subscribers": 72,
-  "views_28d": 79768,
-  "watch_hours_28d": 361,
-  "shorts_view_pct": 66,
-  "shorts_view_s": 21,
+  "subscribers": 75,
+  "views_28d": 81621,
+  "watch_hours_28d": 382,
+  "shorts_view_pct": 67,
+  "shorts_view_s": 22,
   "weekly": [
    3509,
    7728,
@@ -25,22 +25,22 @@
    11644,
    13375,
    9761,
-   35307,
-   4822
+   35414,
+   5210
   ],
-  "likes_28d": 360,
+  "likes_28d": 363,
   "age": {
    "13-17": 0.7,
-   "18-24": 7.2,
-   "25-34": 36.8,
-   "35-44": 34.1,
-   "45-54": 14.6,
+   "18-24": 7.1,
+   "25-34": 36.6,
+   "35-44": 34.2,
+   "45-54": 14.7,
    "55-64": 3.4,
-   "65+": 3.2
+   "65+": 3.1
   },
   "gender": {
-   "male": 97.7,
-   "female": 2.3
+   "male": 97.6,
+   "female": 2.2
   },
   "countries": [
    {
@@ -67,22 +67,22 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 10757,
+    "views": 11403,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 5941,
+    "views": 6233,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3499,
+    "views": 3525,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    },
    {
     "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
-    "views": 3452,
+    "views": 3454,
     "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
    }
   ]
@@ -104,8 +104,8 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 41913,
-  "videos_28d": 34,
+  "views_28d": 41953,
+  "videos_28d": 35,
   "weekly": [
    1023,
    2458,
@@ -113,15 +113,18 @@
    2634,
    4574,
    2653,
-   33249,
-   459
+   33279,
+   640
   ]
  },
  "community": {
-  "telegram": 45,
+  "telegram": 47,
   "discord": 68
  },
- "shorts_views_28d": 203654,
+ "stale": {
+  "instagram": "2026-12-10"
+ },
+ "shorts_views_28d": 205547,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
