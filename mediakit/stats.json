@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "period": {
-  "from": "2026-11-13",
-  "to": "2026-12-10"
+  "from": "2026-11-14",
+  "to": "2026-12-11"
  },
  "twitch": {
-  "followers": 977,
+  "followers": 976,
   "type": "affiliate",
   "streams_28d": 12,
   "streams_per_week": 5.6,
@@ -14,8 +14,8 @@
  },
  "youtube": {
   "subscribers": 77,
-  "views_28d": 81513,
-  "watch_hours_28d": 382,
+  "views_28d": 81721,
+  "watch_hours_28d": 386,
   "shorts_view_pct": 67,
   "shorts_view_s": 22,
   "weekly": [
@@ -24,22 +24,22 @@
    4302,
    11932,
    13378,
-   8722,
-   37057,
-   5696
+   6602,
+   37153,
+   5788
   ],
-  "likes_28d": 363,
+  "likes_28d": 368,
   "age": {
    "13-17": 0.7,
    "18-24": 7.1,
    "25-34": 36.6,
    "35-44": 34.2,
-   "45-54": 14.7,
+   "45-54": 14.8,
    "55-64": 3.4,
    "65+": 3.1
   },
   "gender": {
-   "male": 97.6,
+   "male": 97.7,
    "female": 2.2
   },
   "countries": [
@@ -67,22 +67,22 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11315,
+    "views": 11450,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 6230,
+    "views": 6495,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3524,
+    "views": 3542,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    },
    {
     "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
-    "views": 3454,
+    "views": 3456,
     "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
    }
   ]
@@ -104,8 +104,8 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 42234,
-  "videos_28d": 36,
+  "views_28d": 42110,
+  "videos_28d": 35,
   "weekly": [
    1023,
    2458,
@@ -113,8 +113,8 @@
    2634,
    4575,
    2654,
-   33373,
-   825
+   33404,
+   1013
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 205720,
+ "shorts_views_28d": 205804,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
