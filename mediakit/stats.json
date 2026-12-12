@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "period": {
-  "from": "2026-11-14",
-  "to": "2026-12-11"
+  "from": "2026-11-15",
+  "to": "2026-12-12"
  },
  "twitch": {
   "followers": 978,
@@ -14,8 +14,8 @@
  },
  "youtube": {
   "subscribers": 79,
-  "views_28d": 81282,
-  "watch_hours_28d": 384,
+  "views_28d": 80171,
+  "watch_hours_28d": 382,
   "shorts_view_pct": 67,
   "shorts_view_s": 22,
   "weekly": [
@@ -24,23 +24,23 @@
    4302,
    11644,
    13385,
-   9763,
-   36961,
-   7483
+   9764,
+   37008,
+   7834
   ],
-  "likes_28d": 368,
+  "likes_28d": 375,
   "age": {
    "13-17": 0.7,
    "18-24": 7.1,
-   "25-34": 36.6,
-   "35-44": 34.2,
-   "45-54": 14.8,
+   "25-34": 36.5,
+   "35-44": 34.4,
+   "45-54": 14.9,
    "55-64": 3.4,
    "65+": 3.1
   },
   "gender": {
-   "male": 97.7,
-   "female": 2.2
+   "male": 97.8,
+   "female": 2.3
   },
   "countries": [
    {
@@ -67,22 +67,22 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11020,
+    "views": 11172,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 6496,
+    "views": 6701,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3542,
+    "views": 3557,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    },
    {
     "title": "Самое время переходить на евро 🔥 ×10 опыта в каждом бою до 11 января",
-    "views": 3456,
+    "views": 3462,
     "url": "https://youtube.com/shorts/Lqk6oFvPUTo"
    }
   ]
@@ -104,8 +104,8 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 43444,
-  "videos_28d": 36,
+  "views_28d": 43651,
+  "videos_28d": 35,
   "weekly": [
    1025,
    2458,
@@ -113,8 +113,8 @@
    2634,
    4576,
    2654,
-   33522,
-   2228
+   33540,
+   2731
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 206699,
+ "shorts_views_28d": 205795,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
