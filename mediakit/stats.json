@@ -7,10 +7,10 @@
  "twitch": {
   "followers": 976,
   "type": "affiliate",
-  "streams_28d": 12,
-  "streams_per_week": 5.6,
+  "streams_28d": 11,
+  "streams_per_week": 5.9,
   "avg_stream_hours": 3.2,
-  "window_days": 15
+  "window_days": 13
  },
  "youtube": {
   "subscribers": 77,
@@ -25,8 +25,8 @@
    11932,
    13378,
    6602,
-   37235,
-   6157
+   37251,
+   6419
   ],
   "likes_28d": 368,
   "age": {
@@ -67,12 +67,12 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11450,
+    "views": 11020,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 6495,
+    "views": 6496,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -104,7 +104,7 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 42977,
+  "views_28d": 43060,
   "videos_28d": 35,
   "weekly": [
    1023,
@@ -113,8 +113,8 @@
    2634,
    4575,
    2654,
-   33442,
-   1842
+   33446,
+   1921
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 206232,
+ "shorts_views_28d": 206315,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
