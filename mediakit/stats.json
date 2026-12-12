@@ -14,7 +14,7 @@
  },
  "youtube": {
   "subscribers": 79,
-  "views_28d": 80171,
+  "views_28d": 80164,
   "watch_hours_28d": 382,
   "shorts_view_pct": 67,
   "shorts_view_s": 22,
@@ -25,8 +25,8 @@
    11644,
    13385,
    9764,
-   37008,
-   7834
+   37048,
+   8069
   ],
   "likes_28d": 375,
   "age": {
@@ -104,7 +104,7 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 43651,
+  "views_28d": 44458,
   "videos_28d": 35,
   "weekly": [
    1025,
@@ -113,8 +113,8 @@
    2634,
    4576,
    2654,
-   33540,
-   2731
+   33553,
+   3525
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 205795,
+ "shorts_views_28d": 206595,
  "weeks": [
   "2026-10-19",
   "2026-10-26",
