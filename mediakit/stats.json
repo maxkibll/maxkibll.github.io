@@ -7,10 +7,10 @@
  "twitch": {
   "followers": 977,
   "type": "affiliate",
-  "streams_28d": 13,
-  "streams_per_week": 6.1,
+  "streams_28d": 12,
+  "streams_per_week": 6.0,
   "avg_stream_hours": 3.0,
-  "window_days": 15
+  "window_days": 14
  },
  "youtube": {
   "subscribers": 79,
@@ -20,12 +20,12 @@
   "shorts_view_s": 22,
   "weekly": [
    7729,
-   4302,
+   4303,
    11647,
-   13394,
+   13395,
    9765,
-   37383,
-   10588,
+   37408,
+   10681,
    0
   ],
   "likes_28d": 377,
@@ -104,7 +104,7 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 46578,
+  "views_28d": 46590,
   "videos_28d": 35,
   "weekly": [
    2458,
@@ -112,8 +112,8 @@
    2634,
    4576,
    2654,
-   33711,
-   5637,
+   33713,
+   5647,
    0
   ]
  },
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 207696,
+ "shorts_views_28d": 207708,
  "weeks": [
   "2026-10-26",
   "2026-11-02",
