@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "period": {
-  "from": "2026-11-17",
-  "to": "2026-12-14"
+  "from": "2026-11-18",
+  "to": "2026-12-15"
  },
  "twitch": {
   "followers": 979,
   "type": "affiliate",
-  "streams_28d": 12,
-  "streams_per_week": 6.0,
-  "avg_stream_hours": 2.9,
-  "window_days": 14
+  "streams_28d": 13,
+  "streams_per_week": 6.1,
+  "avg_stream_hours": 2.8,
+  "window_days": 15
  },
  "youtube": {
   "subscribers": 79,
-  "views_28d": 79701,
-  "watch_hours_28d": 388,
+  "views_28d": 80651,
+  "watch_hours_28d": 389,
   "shorts_view_pct": 69,
   "shorts_view_s": 23,
   "weekly": [
    7730,
    4304,
-   13292,
-   15008,
-   9769,
-   43844,
-   11654,
-   727
+   13293,
+   15009,
+   9770,
+   43922,
+   11698,
+   1227
   ],
-  "likes_28d": 379,
+  "likes_28d": 382,
   "age": {
    "13-17": 0.7,
-   "18-24": 7.2,
-   "25-34": 37.3,
+   "18-24": 7.3,
+   "25-34": 37.5,
    "35-44": 34.2,
-   "45-54": 14.8,
-   "55-64": 3.3,
-   "65+": 2.4
+   "45-54": 14.7,
+   "55-64": 3.1,
+   "65+": 2.3
   },
   "gender": {
-   "male": 97.9,
+   "male": 97.8,
    "female": 2.0
   },
   "countries": [
@@ -67,17 +67,17 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11313,
+    "views": 11366,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 7096,
+    "views": 7293,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3577,
+    "views": 3598,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    },
    {
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 46822,
+  "views_28d": 46628,
   "videos_28d": 35,
   "weekly": [
    2458,
    1784,
    2634,
    4576,
-   2654,
-   33861,
-   5752,
-   327
+   2655,
+   33885,
+   5756,
+   349
   ]
  },
  "community": {
@@ -122,10 +122,9 @@
   "discord": 68
  },
  "stale": {
-  "twitch": "2026-12-15",
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 208496,
+ "shorts_views_28d": 209252,
  "weeks": [
   "2026-10-26",
   "2026-11-02",
