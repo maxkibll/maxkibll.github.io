@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "period": {
-  "from": "2026-11-19",
-  "to": "2026-12-16"
+  "from": "2026-11-20",
+  "to": "2026-12-17"
  },
  "twitch": {
   "followers": 983,
   "type": "affiliate",
   "streams_28d": 13,
   "streams_per_week": 6.1,
-  "avg_stream_hours": 2.6,
+  "avg_stream_hours": 2.8,
   "window_days": 15
  },
  "youtube": {
   "subscribers": 85,
-  "views_28d": 80905,
-  "watch_hours_28d": 389,
-  "shorts_view_pct": 69,
+  "views_28d": 81252,
+  "watch_hours_28d": 393,
+  "shorts_view_pct": 70,
   "shorts_view_s": 23,
   "weekly": [
-   7866,
+   10489,
    4304,
    11649,
-   14747,
+   11217,
    9772,
-   38681,
+   36755,
    11860,
-   5073
+   5051
   ],
   "likes_28d": 377,
   "age": {
    "13-17": 0.7,
-   "18-24": 7.4,
-   "25-34": 37.6,
-   "35-44": 34.3,
-   "45-54": 14.8,
-   "55-64": 3.1,
-   "65+": 2.3
+   "18-24": 7.3,
+   "25-34": 37.8,
+   "35-44": 34.2,
+   "45-54": 14.7,
+   "55-64": 3,
+   "65+": 2.2
   },
   "gender": {
-   "male": 98.2,
+   "male": 97.9,
    "female": 2.0
   },
   "countries": [
@@ -67,23 +67,23 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11377,
+    "views": 11391,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 7461,
+    "views": 7627,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
-    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3608,
-    "url": "https://youtube.com/shorts/JrpsPhNs0to"
+    "title": "Пошли вон отсюда! 🔥 Belier под бит",
+    "views": 3763,
+    "url": "https://youtube.com/shorts/O4K5yTE0p-c"
    },
    {
-    "title": "Пошли вон отсюда! 🔥 Belier под бит",
-    "views": 3579,
-    "url": "https://youtube.com/shorts/O4K5yTE0p-c"
+    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
+    "views": 3620,
+    "url": "https://youtube.com/shorts/JrpsPhNs0to"
    }
   ]
  },
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 47658,
-  "videos_28d": 38,
+  "views_28d": 47597,
+  "videos_28d": 37,
   "weekly": [
    2458,
    1784,
    2634,
    4576,
    2657,
-   34017,
-   5787,
-   1366
+   34036,
+   5791,
+   1419
   ]
  },
  "community": {
@@ -122,9 +122,10 @@
   "discord": 68
  },
  "stale": {
-  "instagram": "2026-12-10"
+  "instagram": "2026-12-10",
+  "community": "2026-12-17"
  },
- "shorts_views_28d": 210536,
+ "shorts_views_28d": 210822,
  "weeks": [
   "2026-10-26",
   "2026-11-02",
