@@ -7,10 +7,10 @@
  "twitch": {
   "followers": 983,
   "type": "affiliate",
-  "streams_28d": 13,
-  "streams_per_week": 6.1,
+  "streams_28d": 12,
+  "streams_per_week": 6.0,
   "avg_stream_hours": 2.8,
-  "window_days": 15
+  "window_days": 14
  },
  "youtube": {
   "subscribers": 85,
@@ -24,9 +24,9 @@
    11649,
    11218,
    9772,
-   36810,
+   36817,
    11863,
-   5253
+   5341
   ],
   "likes_28d": 377,
   "age": {
@@ -77,7 +77,7 @@
    },
    {
     "title": "Пошли вон отсюда! 🔥 Belier под бит",
-    "views": 3763,
+    "views": 3761,
     "url": "https://youtube.com/shorts/O4K5yTE0p-c"
    },
    {
@@ -104,7 +104,7 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 47641,
+  "views_28d": 47664,
   "videos_28d": 37,
   "weekly": [
    2458,
@@ -112,9 +112,9 @@
    2634,
    4576,
    2657,
-   34046,
+   34054,
    5791,
-   1453
+   1468
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 210866,
+ "shorts_views_28d": 210889,
  "weeks": [
   "2026-10-26",
   "2026-11-02",
