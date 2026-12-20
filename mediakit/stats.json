@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "period": {
-  "from": "2026-11-22",
-  "to": "2026-12-19"
+  "from": "2026-11-23",
+  "to": "2026-12-20"
  },
  "twitch": {
-  "followers": 983,
+  "followers": 982,
   "type": "affiliate",
-  "streams_28d": 12,
-  "streams_per_week": 6.0,
+  "streams_28d": 13,
+  "streams_per_week": 6.5,
   "avg_stream_hours": 2.8,
   "window_days": 14
  },
  "youtube": {
   "subscribers": 88,
-  "views_28d": 80929,
-  "watch_hours_28d": 403,
+  "views_28d": 79634,
+  "watch_hours_28d": 398,
   "shorts_view_pct": 69,
   "shorts_view_s": 23,
   "weekly": [
-   7731,
-   5647,
+   5629,
    11651,
-   11220,
+   11221,
    9775,
-   23927,
-   11871,
-   8434
+   23949,
+   11873,
+   8761,
+   0
   ],
   "likes_28d": 388,
   "age": {
    "13-17": 0.6,
    "18-24": 7.5,
-   "25-34": 38.1,
+   "25-34": 37.9,
    "35-44": 34.2,
    "45-54": 14.7,
    "55-64": 2.9,
    "65+": 2.1
   },
   "gender": {
-   "male": 98.2,
-   "female": 1.9
+   "male": 98.1,
+   "female": 1.8
   },
   "countries": [
    {
@@ -67,12 +67,12 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11413,
+    "views": 11421,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 7933,
+    "views": 8132,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -82,7 +82,7 @@
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3651,
+    "views": 3663,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    }
   ]
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 44926,
-  "videos_28d": 37,
+  "views_28d": 44896,
+  "videos_28d": 36,
   "weekly": [
-   2459,
    1784,
    2635,
    4576,
    2658,
-   34275,
-   5811,
-   2109
+   34296,
+   5815,
+   2127,
+   0
   ]
  },
  "community": {
@@ -124,15 +124,15 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 207828,
+ "shorts_views_28d": 206503,
  "weeks": [
-  "2026-10-26",
   "2026-11-02",
   "2026-11-09",
   "2026-11-16",
   "2026-11-23",
   "2026-11-30",
   "2026-12-07",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-21"
  ]
 }
