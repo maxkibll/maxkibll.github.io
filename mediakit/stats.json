@@ -9,7 +9,7 @@
   "type": "affiliate",
   "streams_28d": 15,
   "streams_per_week": 7.0,
-  "avg_stream_hours": 3.1,
+  "avg_stream_hours": 3.2,
   "window_days": 15
  },
  "youtube": {
@@ -19,14 +19,14 @@
   "shorts_view_pct": 69,
   "shorts_view_s": 23,
   "weekly": [
-   4033,
+   4288,
    11652,
-   13410,
-   10969,
-   37933,
-   11901,
-   9657,
-   1480
+   13413,
+   9775,
+   38000,
+   11264,
+   9660,
+   1618
   ],
   "likes_28d": 392,
   "age": {
@@ -72,7 +72,7 @@
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 8566,
+    "views": 8563,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 43617,
+  "views_28d": 43629,
   "videos_28d": 37,
   "weekly": [
    1784,
    2636,
    4579,
    2665,
-   34511,
+   34517,
    5828,
    2151,
-   376
+   382
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 204351,
+ "shorts_views_28d": 204363,
  "weeks": [
   "2026-11-02",
   "2026-11-09",
