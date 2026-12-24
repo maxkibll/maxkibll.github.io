@@ -9,7 +9,7 @@
   "type": "affiliate",
   "streams_28d": 15,
   "streams_per_week": 7.0,
-  "avg_stream_hours": 3.3,
+  "avg_stream_hours": 3.5,
   "window_days": 15
  },
  "youtube": {
@@ -20,13 +20,13 @@
   "shorts_view_s": 24,
   "weekly": [
    4288,
-   11652,
-   13416,
-   9070,
-   38293,
-   11915,
-   9727,
-   4331
+   12192,
+   13417,
+   8736,
+   38347,
+   9137,
+   10779,
+   4409
   ],
   "likes_28d": 405,
   "age": {
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 43929,
+  "views_28d": 43952,
   "videos_28d": 37,
   "weekly": [
    1784,
    2636,
    4579,
    2665,
-   34671,
-   5836,
+   34676,
+   5839,
    2170,
-   683
+   698
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 204163,
+ "shorts_views_28d": 204186,
  "weeks": [
   "2026-11-02",
   "2026-11-09",
