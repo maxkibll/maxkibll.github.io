@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "period": {
-  "from": "2026-11-26",
-  "to": "2026-12-23"
+  "from": "2026-11-27",
+  "to": "2026-12-24"
  },
  "twitch": {
-  "followers": 991,
+  "followers": 990,
   "type": "affiliate",
   "streams_28d": 15,
   "streams_per_week": 7.0,
-  "avg_stream_hours": 3.1,
+  "avg_stream_hours": 3.3,
   "window_days": 15
  },
  "youtube": {
   "subscribers": 94,
-  "views_28d": 78553,
-  "watch_hours_28d": 399,
+  "views_28d": 78261,
+  "watch_hours_28d": 403,
   "shorts_view_pct": 69,
-  "shorts_view_s": 23,
+  "shorts_view_s": 24,
   "weekly": [
    4288,
    11652,
    13416,
    9070,
-   38264,
-   11913,
-   9725,
-   3930
+   38293,
+   11915,
+   9727,
+   4331
   ],
-  "likes_28d": 394,
+  "likes_28d": 405,
   "age": {
    "13-17": 0.5,
    "18-24": 7.9,
-   "25-34": 38.6,
-   "35-44": 34.1,
+   "25-34": 38.8,
+   "35-44": 34.2,
    "45-54": 14.6,
-   "55-64": 2.5,
-   "65+": 1.7
+   "55-64": 2.4,
+   "65+": 1.5
   },
   "gender": {
    "male": 98.3,
@@ -57,7 +57,7 @@
    },
    {
     "code": "KZ",
-    "share": 7
+    "share": 6
    },
    {
     "code": "DE",
@@ -67,12 +67,12 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11454,
+    "views": 11462,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 8759,
+    "views": 9026,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -82,7 +82,7 @@
    },
    {
     "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 3714,
+    "views": 3738,
     "url": "https://youtube.com/shorts/JrpsPhNs0to"
    }
   ]
@@ -104,17 +104,17 @@
   "avg_watch_s": 16.2
  },
  "tiktok": {
-  "views_28d": 43934,
-  "videos_28d": 38,
+  "views_28d": 43929,
+  "videos_28d": 37,
   "weekly": [
    1784,
    2636,
    4579,
    2665,
-   34652,
-   5832,
-   2164,
-   650
+   34671,
+   5836,
+   2170,
+   683
   ]
  },
  "community": {
@@ -124,7 +124,7 @@
  "stale": {
   "instagram": "2026-12-10"
  },
- "shorts_views_28d": 204460,
+ "shorts_views_28d": 204163,
  "weeks": [
   "2026-11-02",
   "2026-11-09",
