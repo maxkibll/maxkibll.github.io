@@ -13,20 +13,20 @@
   "window_days": 15
  },
  "youtube": {
-  "subscribers": 98,
+  "subscribers": 99,
   "views_28d": 73586,
   "watch_hours_28d": 405,
   "shorts_view_pct": 69,
   "shorts_view_s": 24,
   "weekly": [
    11653,
-   18077,
+   18079,
    9782,
-   36986,
-   11962,
+   37022,
+   11964,
    10145,
-   10812,
-   6885
+   10813,
+   7245
   ],
   "likes_28d": 432,
   "age": {
@@ -72,7 +72,7 @@
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 7248,
+    "views": 7247,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -89,39 +89,39 @@
  },
  "instagram": {
   "followers": 49,
-  "views_28d": 84695,
+  "views_28d": 84787,
   "reels_28d": 36,
   "weekly": [
    1430,
    22341,
-   20684,
-   14457,
-   29055,
-   9707,
-   17937,
-   23818
+   20687,
+   14459,
+   29056,
+   9711,
+   17951,
+   23891
   ],
   "avg_watch_s": 18.6
  },
  "tiktok": {
-  "views_28d": 28665,
+  "views_28d": 28721,
   "videos_28d": 39,
   "weekly": [
    2636,
    4580,
    2667,
-   35069,
+   35077,
    5860,
    2220,
    1257,
-   7113
+   7169
   ]
  },
  "community": {
   "telegram": 58,
   "discord": 71
  },
- "shorts_views_28d": 186946,
+ "shorts_views_28d": 187094,
  "weeks": [
   "2026-11-09",
   "2026-11-16",
