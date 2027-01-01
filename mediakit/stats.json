@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "period": {
-  "from": "2026-12-03",
-  "to": "2026-12-30"
+  "from": "2026-12-04",
+  "to": "2026-12-31"
  },
  "twitch": {
-  "followers": 998,
+  "followers": 1001,
   "type": "affiliate",
   "streams_28d": 12,
-  "streams_per_week": 5.6,
-  "avg_stream_hours": 4.0,
-  "window_days": 15
+  "streams_per_week": 6.0,
+  "avg_stream_hours": 4.1,
+  "window_days": 14
  },
  "youtube": {
   "subscribers": 100,
-  "views_28d": 73586,
-  "watch_hours_28d": 405,
-  "shorts_view_pct": 69,
-  "shorts_view_s": 24,
+  "views_28d": 72822,
+  "watch_hours_28d": 395,
+  "shorts_view_pct": 67,
+  "shorts_view_s": 23,
   "weekly": [
    11653,
    18083,
    9782,
-   37134,
-   11964,
-   10145,
-   10825,
-   8245
+   41038,
+   11975,
+   8881,
+   10844,
+   9273
   ],
-  "likes_28d": 432,
+  "likes_28d": 436,
   "age": {
    "13-17": 0.5,
-   "18-24": 8.2,
-   "25-34": 39.2,
-   "35-44": 34.6,
-   "45-54": 15.0,
-   "55-64": 2,
+   "18-24": 8.5,
+   "25-34": 39.8,
+   "35-44": 34.2,
+   "45-54": 14.7,
+   "55-64": 1.9,
    "65+": 0.5
   },
   "gender": {
-   "male": 98.9,
-   "female": 1.1
+   "male": 98.7,
+   "female": 1.4
   },
   "countries": [
    {
     "code": "RU",
-    "share": 65
+    "share": 66
    },
    {
     "code": "UA",
@@ -67,12 +67,12 @@
   "top": [
    {
     "title": "240 коробок, Карл! 🎁 Что выпало из новогодних коробок WoT",
-    "views": 11478,
+    "views": 11482,
     "url": "https://youtube.com/shorts/YVecd-MpEQo"
    },
    {
     "title": "Какую десятку брать за халяву? 🤔 Бесплатная ветка со 2 декабря",
-    "views": 7247,
+    "views": 6331,
     "url": "https://youtube.com/shorts/yJOu_JXQvfI"
    },
    {
@@ -81,47 +81,50 @@
     "url": "https://youtube.com/shorts/O4K5yTE0p-c"
    },
    {
-    "title": "Что дали за 12 лет в World of Tanks? 🎁 Заслуженная награда 2026",
-    "views": 2619,
-    "url": "https://youtube.com/shorts/JrpsPhNs0to"
+    "title": "Опять нету анимации? А вот и галочка ✅ Коробки WoT",
+    "views": 2214,
+    "url": "https://youtube.com/shorts/k1H-8c8IKd4"
    }
   ]
  },
  "instagram": {
-  "followers": 51,
-  "views_28d": 85648,
-  "reels_28d": 37,
+  "followers": 52,
+  "views_28d": 85776,
+  "reels_28d": 35,
   "weekly": [
    176,
    22343,
-   20730,
-   14466,
-   29060,
-   9720,
-   17986,
-   24704
+   20735,
+   14468,
+   29062,
+   9723,
+   18006,
+   25747
   ],
-  "avg_watch_s": 18.6
+  "avg_watch_s": 18.7
  },
  "tiktok": {
-  "views_28d": 29094,
-  "videos_28d": 40,
+  "views_28d": 18501,
+  "videos_28d": 38,
   "weekly": [
    2636,
    4580,
    2667,
-   35106,
-   5860,
-   2222,
-   1259,
-   7536
+   35150,
+   5863,
+   2225,
+   1273,
+   8242
   ]
  },
  "community": {
   "telegram": 58,
   "discord": 71
  },
- "shorts_views_28d": 188328,
+ "stale": {
+  "community": "2026-12-31"
+ },
+ "shorts_views_28d": 177099,
  "weeks": [
   "2026-11-09",
   "2026-11-16",
